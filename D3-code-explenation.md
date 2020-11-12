@@ -6,6 +6,6 @@
 1. Fourth I learned how to use the cleaned up dataset to plot dots on the map. This was done using with appending circles into the same group as the map and giving them a cx and cy attribute of the corresponding coordinates.
 1. Fifth I leaned there is such a thing as a limit to an API call. The dataset I used to plot the dots on the map had 6100 total entries but I wasn't getting them all in the beginning. And thanks to Victor I learned you can add `$limit=6100` to the end of the endpoit url to get all the entries. 
 1. Sixth I learned how to make the map _zoomable_. At first I struggled a bit and it took a lot of time to get it to work. I turned out it was caused but the function not getting acces to the `d3.event` so I had to come up with a workaround. But as I said, it was done using a `.call` event which triggers a function that translates the size of the map when the mousewheel is being used. 
-1. Seventh I learned how to make a reset buttonn 
+1. Seventh I learned how to make a reset button for the zoom in case it gets all messed up and a user wants to reset it. I used a bit of code I found on stackoverflow for that.
 
-All the code can be found here
+All the code can be found [here](https://github.com/mbergevoet/frontend-data/blob/master/frontend-data/index.js)
