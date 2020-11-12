@@ -102,3 +102,6 @@ function rgbToHex (arr) {
 Then I prepare the rgb items for conversion in to hex. For this I'm using functions from [stackoverflow](https://stackoverflow.com/questions/5623838/rgb-to-hex-and-hex-to-rgb). Because the code wasn't directly usable I had some help from Veerle. She helped me change the code so that an array could be loaded into the function `rgbToHex` instead of three separate values as was before. <br>
 After the values pass through the function `rgbToHex` with `const correctRgb = rgbToHex(rgbValues)` I push the converted data back into the main array `correctHexValues.push(correctRgb)` and adds the hastag signs back to the front because I previously removed them with a for loop. For some reason I couldn't get it to work with a `forEach` loop. I could hava also used a map function again but that seemed kind of unnecessary to me in this case.
 
+# Frontend Data
+
+TODO
