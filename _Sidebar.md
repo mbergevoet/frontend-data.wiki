@@ -18,5 +18,5 @@
 
 [ :soap: Data cleaning](https://github.com/mbergevoet/frontend-data/wiki/Data-Cleaning)
 
-[ :scroll: D3 code explanation](https://github.com/mbergevoet/frontend-data/wiki/D3-code-explenation)
+[ :scroll: D3 learning insights](https://github.com/mbergevoet/frontend-data/wiki/D3-code-explenation)
 
