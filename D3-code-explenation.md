@@ -1,1 +1,11 @@
-TODO
+# Things I've learned from the past weeks
+
+1. Fist of all in the Frontend Data course I've learned how to better transform and clean data. Specifically I've learned how to clean and split up coordinates that were in a different format and not seperated. The coordinates were inside `POINTS` `POLYGON` `MULTIPOLYGON` and `GEOMETRYCOLLECTIONLINESTRING` which all had a lot of coordinates inside of them. I had to get just one out of each using `replaces`. And I used `.split(' ')` to devide the coordinates into two separate properties. And to only return those longitude and latitude return only those properties in a new json structure becuase I only needed those.
+1. Second I learned how important it is to check if a property even exists. I had a problem for a while with plotting the geo points were one entry didn't have the coordinates so the code did not know what to replace and stopped working entirely. So with the help of Laurens I was able to implement a solution which would find the entry that didn't have the property with the coordinates in it and give it a value of 1.
+1. Third I learned how to draw a map with the help and code from other students like Rowin, Victor and Sam. They used a topojson file which contained coordinates for all the townships in the Netherlands. With that topojson it will create paths that can be used in an SVG using `geoPath()` to make them. Then combining that with a projection `geoMercator()` and the right scale and coordinates to center it. 
+1. Fourth I learned how to use the cleaned up dataset to plot dots on the map. This was done using with appending circles into the same group as the map and giving them a cx and cy attribute of the corresponding coordinates.
+1. Fifth I leaned there is such a thing as a limit to an API call. The dataset I used to plot the dots on the map had 6100 total entries but I wasn't getting them all in the beginning. And thanks to Victor I learned you can add `$limit=6100` to the end of the endpoit url to get all the entries. 
+1. Sixth I learned how to make the map _zoomable_. At first I struggled a bit and it took a lot of time to get it to work. I turned out it was caused but the function not getting acces to the `d3.event` so I had to come up with a workaround. But as I said, it was done using a `.call` event which triggers a function that translates the size of the map when the mousewheel is being used. 
+1. Seventh I learned how to make a reset buttonn 
+
+All the code can be found here
