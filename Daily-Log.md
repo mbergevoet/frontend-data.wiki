@@ -94,3 +94,19 @@ Laurens started off the day with another meeting to talk about the planning of t
 - Splitting some logic into separate modules and importing them in `index.js`
 - Processing feedback in Wiki
 - Standup 
+
+## Wednesday November 11th
+- Start with Laurens
+- Asking Danny for help with zoom feature
+- Asking Rowing help for zoom function
+- Trying to implement zoom function
+- Standup with support group
+
+## Thursday November 12th
+- Peer review explination with Lauren
+- Writing peer review for Lars
+- Making changes to repo with Jordy's feedback
+- Getting zoom to work
+- Getting reset zoom button to work
+- Asking Laurens about update function
+- Struggeling with update function
