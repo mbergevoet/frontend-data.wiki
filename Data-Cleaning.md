@@ -1,6 +1,6 @@
 # Functional programming survey data cleaning
 
-## v1
+## FP code v1
 First I loaded in all the data as demonstrated by Laurens using the json bypass where I put the json data in an array and give the file the .js extention. Then it can be _loaded_ in in another js file using this line `const surveyAnswer = data`. Then I chose to use the colomn with the hex values of the eye colors of the students. I started by filtering those out first and uppercased them.
 ```js
 const specificAnswer = surveyAnswer.map(answer => answer[colomnName].toUpperCase())
@@ -15,7 +15,7 @@ const wrongValues = specificAnswer.filter(color => color.length != 7)
 ```
 With these incorrect value's I wanted to create a function that could detect if value's were hex value's but missed the hashtag infront. 
 
-## v2
+## FP code v2
 
 After help from Sergio and Jordy my code for cleaning up the eye color column looked like this. I dicovered that my approach of seperating different types in the data wasn't really the way to go and it could be done easier using this code. I replace all the values that aren't hex values without using any functions. 
 
@@ -37,7 +37,7 @@ const eyeColors = surveyAnswer.map(answer => answer[colomnNameOne]
 console.log(eyeColors)
 ```
 
-## v3
+## FP code v3
 
 All the code above was fairly low effort and not really focused to functional programming. So I decided to overhaul the code and add some functions. The way the data was loaded in was still the same
 ```js
@@ -101,7 +101,3 @@ function rgbToHex (arr) {
 ```
 Then I prepare the rgb items for conversion in to hex. For this I'm using functions from [stackoverflow](https://stackoverflow.com/questions/5623838/rgb-to-hex-and-hex-to-rgb). Because the code wasn't directly usable I had some help from Veerle. She helped me change the code so that an array could be loaded into the function `rgbToHex` instead of three separate values as was before. <br>
 After the values pass through the function `rgbToHex` with `const correctRgb = rgbToHex(rgbValues)` I push the converted data back into the main array `correctHexValues.push(correctRgb)` and adds the hastag signs back to the front because I previously removed them with a for loop. For some reason I couldn't get it to work with a `forEach` loop. I could hava also used a map function again but that seemed kind of unnecessary to me in this case.
-
-# Frontend Data
-
-TODO
