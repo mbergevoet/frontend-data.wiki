@@ -16,7 +16,7 @@
 
 # Code
 
-[ :soap: Data cleaning](https://github.com/mbergevoet/frontend-data/wiki/8.-%F0%9F%A7%BC-Data-Cleaning)
+[ :soap: Data cleaning](https://github.com/mbergevoet/frontend-data/wiki/Data-Cleaning)
 
 [ :scroll: D3 code explanation](https://github.com/mbergevoet/frontend-data/wiki/D3-code-explenation)
 
