@@ -1,7 +1,7 @@
 # Theme
 After doing some brainstorming with my support group on monday 26th I discovered I want to focus on the parking fares/rates/prices as a theme to make a visualisation about. But it's still quite hard to narrow down that theme into a good research question. There a lots of different angels you can chose about the parking fares/rates/prices. Laurens advised to make the question a comparitive question because that's the easiest to get a clear answer to since I'm only working with raw data. 
 
-# Research questions
+# Possible Research questions
 Down here I will list all the questions that seem interesting to me and I can try to answer using the data for the coming 5 weeks. These are obiously not final and can change at any point in the proces. 
 1. How different are the parking rates for private owned parking area's compared to parking area's owned by the township?
 1. Where and in what city are the parking rates the most favorable compared to other cities?
@@ -26,3 +26,21 @@ Out of these four questions the second one seems the most interesting to me. I'v
 # New Resarch question
 
 After some feedback and the guest lecture from the Volkskrant I felt like my research question could be changed. My question as of yet is _Where and in what city are the parking rates the most favorable compared to other cities?_. 
+
+It changed again to _How close to the city centre can you park in different cities?_. This made it easier to make a map with all the carparks ploted on it. I also wanted to have the big cities on it but due to time constraints I wasn't able to fit it in. Some sub questions to this questions are: 
+- Does it affect the parking rate the closer you can park it is?
+- How high or low are the parking rates?
+- What is 'close' to the city centre exactly?
+- What citties/towns will I be looking at?
+- Where in a city/town will I be looking?
+- How do I get the coordinates?
+
+# Final version
+<img src="https://i.imgur.com/TQpTnTe.png" height="600"/> 
+
+# Features 
+- Zoomable map with dots ploted on to it representing 
+- Reset map button that resets the zoom level.
+- Not yet fully implementend but I wanted to have three buttons that would show the car parks with the same _areamanagerid_. This is to visualize the amount of car parks owned by one areamanager.
+
+[Link to live demo](https://mbergevoet.github.io/frontend-data/)
