@@ -1,1 +1,1 @@
-Welcome to the frontend-data wiki!
+Welcome to my wiki pages for Functional Programming and Frondend Data as part of the Information Design Tech-Track. © Merlijn Bergevoet 2020
