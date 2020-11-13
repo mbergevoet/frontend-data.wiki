@@ -90,15 +90,10 @@ function rgbToHex(r, g, b) {
 ```
 For this code to work you have to have the RGB value seperated in to three parts. Then it uses those parts to convert those numbers to hex and finaly it reassembles the values and adds a hashtag in front.
 
-## Promises
-TODO
-## Asynch and await
-TODO
-
 # Frontend data
 
-## `.slice` & `.split`
-TODO
+## `.split()`
+To split the longitude and latitude coordinates into two separate properties I had help from Laurens and [Mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split) to find out how the `.split()` function worked. In the brackets you pass in the string or space you want the property to split. In my case all I had to do was `split(' ')` because the only space still in that sting was inbetween the two coordinates.
 
 
 
