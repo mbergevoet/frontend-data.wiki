@@ -1,6 +1,6 @@
 # Documentation
 
-[ :house: Home ](https://github.com/mbergevoet/frontend-data/wiki/1.-%F0%9F%8F%9A%EF%B8%8F-Home)
+[ :house: Home ](https://github.com/mbergevoet/frontend-data/wiki/Home)
 
 [ :black_nib: Debrief](https://github.com/mbergevoet/frontend-data/wiki/Debrief)
 
