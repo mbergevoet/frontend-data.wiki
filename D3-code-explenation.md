@@ -118,7 +118,7 @@ function drawCities(cityData) {
 const endpointGeoPoints = 'https://opendata.rdw.nl/resource/nsk3-v9n7.json?$limit=6179';
 ```
 
-**Sixth** I learned how to make the map _zoomable_. At first I struggled a bit and it took a lot of time to get it to work. I turned out it was caused but the function not getting acces to the `d3.event` so I had to come up with a workaround. But as I said, it was done using a `.call` event which triggers a function that translates the size of the map when the mousewheel is scrolled. At the top of the ``drawMap()` function I write the code to have to zoom work and after the map is drawn I use `svg.call(zoom)` to call the zoom function on the svg tag.
+**Sixth** I learned how to make the map _zoomable_. At first I struggled a bit and it took a lot of time to get it to work. I turned out it was caused but the function not getting acces to the `d3.event` so I had to come up with a workaround. But as I said, it was done using a `.call` event which triggers a function that translates the size of the map when the mousewheel is scrolled. At the top of the `drawMap()` function I write the code to have to zoom work and after the map is drawn I use `svg.call(zoom)` to call the zoom function on the svg tag.
 
 ```js
 const zoom = d3.zoom()
