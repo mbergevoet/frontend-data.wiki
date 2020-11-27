@@ -31,7 +31,7 @@ export function cleanData(dataArray, key) {
 }
 ```
 
-The coordinates in the dataset were inside `POINTS` `POLYGON` `MULTIPOLYGON` and `GEOMETRYCOLLECTIONLINESTRING` which all had a lot of coordinates inside of them because they can be used to draw shapes. For my use case I had to get just one out of each using `.replace()`. I replace all commas and spaces with empty characters and I get rid of brackets. Using `.slice(0, 24)` I limit the amount of characters to only get one set of coordinates. And I used `.split(' ')` to devide the coordinates into two separate properties. And finaly to only return those longitude and latitude out of the data and to not get all the other properties the dataset contains I use a specific return statement using `{}` and a json structure to only return those value's in my new array. <br>
+The coordinates in the dataset were inside `POINTS` `POLYGON` `MULTIPOLYGON` and `GEOMETRYCOLLECTIONLINESTRING` which all had a lot of coordinates inside of them because they can be used to draw shapes. For my use case I had to get just one out of each using `.replace()`. I replace all commas and spaces with empty characters and I get rid of brackets. Using `.slice(0, 24)` I limit the amount of characters to only get one set of coordinates. And I used `.split(' ')` to devide the coordinates into two separate properties instead of one. And finaly to only return those longitude and latitude out of the data and to not get all the other properties the dataset contains I use a specific return statement using `{}` and a json structure to only return those value's in my new array. <br>
 
 
 ***
