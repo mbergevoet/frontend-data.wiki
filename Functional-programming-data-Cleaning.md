@@ -1,5 +1,3 @@
-# Functional programming survey data cleaning
-
 ## FP attempt 1
 First I loaded in all the data as demonstrated by Laurens using the json bypass where I put the json data in an array and give the file the .js extention. Then it can be _loaded_ in in another js file using this line `const surveyAnswer = data`. Then I chose to use the colomn with the hex values of the eye colors of the students. I started by filtering those out first and uppercased them.
 ```js
