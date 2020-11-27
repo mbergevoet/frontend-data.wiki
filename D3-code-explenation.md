@@ -1,4 +1,10 @@
-# Things I've learned from the past weeks
+# D3 code & file structure
+
+To start off I have two functions in separate files which are `clean.js` and `transform.js`. Obviously they clean and transform the data as the name suggests so the data can be used in D3. How those work in more detail can be read down below. I need an `index.html` for D3 to work and along side the svg tag I have some headings, buttons, and text in there. To style the elements I use some D3 to do it but I mostly just use CSS in the style.css file. For all the code to work I have one `index.js.` where all the action takes place basicly. The link to the code can be found [**here**](https://github.com/mbergevoet/frontend-data/blob/master/frontend-data/index.js). At the top I import select, json, geoPath, geoMercator, zoom from D3 to use later and I import the clean function, transform function and topojson to draw the map later. Below that I declare my global consts which can be accessed by all the function later. On line 23 the real code starts. Here I call the function `makeViz()` and is hoisted because I make the function after it is called on line 25. `makeViz()` is the _builder_ function so to speak as all the functions below are called inside this function. First it draws the map with `drawMap()` where topojson data is being fetched from an endpoint. Second, it fetches the data from both endpoints (RDW and github gist) to get the carpark data and the city centre data with `getData()`. The carpark data is transformed and cleaned on line 46 and 47. Then they functions `drawCities` on line 36 and `drawCarParks()` one line 49 are called and have the fetched and cleaned data as parameters. After that I have four update functions on line 55 and below that the buttons from the html which handle the onclick. They are in the builder function because they need the cleaned data too and there for cannot be in separate functions. In the code comments you can see I idealy wanted the update functions to work a little different but it would work the way I wanted it to. On line 105 the builder function ends and had basicly executed all the code. <br>
+<br>
+Now I will clarify the code in more detail in nine points below.
+
+# Things I've learned in more detail
 
 **Fist** of all in the Frontend Data course I've learned how to better transform and clean data. Specifically I've learned how to clean and split up coordinates that were in a different format and not seperated. To do this I use the following functions:
 
@@ -193,4 +199,3 @@ And **Ninth**, last but not least I learned how to fetch data from a github gist
 ```js
 const endpointCities = 'https://gist.githubusercontent.com/mbergevoet/4481f67f9f218b91f7fe0a34c6407b4f/raw/9f8ddefb2a93335ea0e52a9a137ab3ecd5639535/cities.json';
 ```
-All the code can be found [here](https://github.com/mbergevoet/frontend-data/blob/master/frontend-data/index.js)
